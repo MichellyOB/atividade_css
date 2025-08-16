@@ -1,0 +1,61 @@
+#entertainment {
+    background-color: #fff3e0;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.entretenimento h2 {
+    color: #e65100; 
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.entretenimento .noticia {
+    border-bottom: 1px solid #ff9800;
+    padding: 15px 0;
+}
+
+.entretenimento .noticia h3 {
+    color: #f57c00;
+}
+
+.entretenimento a {
+    color: #e65100;
+    text-decoration: none;
+    font-weight: bold;
+}
+.entretenimento a:hover {
+    text-decoration: underline;
+}
+
+#technology {
+    background-color: #e3f2fd; 
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.tecnologia h2 {
+    color: #0d47a1; 
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.tecnologia .noticia {
+    border-bottom: 1px solid #2196f3;
+    padding: 15px 0;
+}
+
+.tecnologia .noticia h3 {
+    color: #1565c0;
+}
+
+.tecnologia a {
+    color: #0d47a1;
+    text-decoration: none;
+    font-weight: bold;
+}
+.tecnologia a:hover {
+    text-decoration: underline;
+}
